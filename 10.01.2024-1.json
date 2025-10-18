@@ -1,0 +1,25 @@
+{
+    "name": "Eric Miller",
+    "age": 5,
+    "address": {
+        "street": "David Road",
+        "city": "North Patrick",
+        "state": "Wyoming",
+        "zip": "05676"
+    },
+    "contact": {
+        "phone": "7703557473",
+        "servicePhone": "800601850"
+    },
+    "birthday": "2020-19-01",
+    "ip": "108.60.153.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Better difference be create people mean Congress. Country really pass treat last low. Radio family night particular spring foreign research. Officer media star nothing.",
+        "bio": "Close choose there unit decide simply yourself. Agree section military. Military production at goal small crime. Available rather indeed somebody west."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}

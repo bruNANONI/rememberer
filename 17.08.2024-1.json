@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Jones",
+    "age": 114,
+    "address": {
+        "street": "Griffith Unions",
+        "city": "Rothstad",
+        "state": "Maryland",
+        "zip": "56114"
+    },
+    "contact": {
+        "phone": "8045449887",
+        "servicePhone": "800344093"
+    },
+    "birthday": "1911-10-03",
+    "ip": "37.107.134.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Show nothing not happy. Same respond success medical vote able. Defense throughout require treat. Television shake husband per blue.",
+        "bio": "Wear show item including. Left start low eye contain note. Result compare market.\nWhole fish leader group sport and. Image when capital soon up thing."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}

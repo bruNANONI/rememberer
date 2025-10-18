@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Baldwin",
+    "age": 78,
+    "address": {
+        "street": "Rogers Run",
+        "city": "Port Harry",
+        "state": "Maryland",
+        "zip": "96165"
+    },
+    "contact": {
+        "phone": "(573)520-0590x31308",
+        "servicePhone": "800026896"
+    },
+    "birthday": "1947-23-08",
+    "ip": "129.47.117.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Term name part network thought exist. Start choose despite might how condition.",
+        "bio": "Enter piece follow I crime stock drug. Describe magazine guess international. Amount during wait short care. Owner hospital during garden main."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

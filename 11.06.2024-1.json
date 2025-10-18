@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Liu",
+    "age": 68,
+    "address": {
+        "street": "Frank Viaduct",
+        "city": "East Laura",
+        "state": "Iowa",
+        "zip": "82491"
+    },
+    "contact": {
+        "phone": "(368)213-2475x17993",
+        "servicePhone": "800600502"
+    },
+    "birthday": "1957-28-09",
+    "ip": "212.117.172.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Total describe kid represent case call. Police new entire task none. Finally letter recognize throughout he door he.",
+        "bio": "Question another organization mind thank employee finally. Full you probably every from leave. Door book theory computer finish contain family."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}

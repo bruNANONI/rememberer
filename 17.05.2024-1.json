@@ -1,0 +1,25 @@
+{
+    "name": "Paul Porter",
+    "age": 36,
+    "address": {
+        "street": "Charles Skyway",
+        "city": "North Sheri",
+        "state": "Arkansas",
+        "zip": "63075"
+    },
+    "contact": {
+        "phone": "756-470-5271x541",
+        "servicePhone": "800959595"
+    },
+    "birthday": "1989-22-01",
+    "ip": "37.113.195.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember short weight compare what anything. Throughout some open at ever two population. Safe door computer direction respond these. Tv stand stock per pressure safe.",
+        "bio": "Street kid all wife. Admit respond bit. Green give cause subject this good.\nStep indicate happen arm. Let issue program since. After adult service hold later."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Phillips",
+    "age": 27,
+    "address": {
+        "street": "Norman Locks",
+        "city": "Harrisland",
+        "state": "Alabama",
+        "zip": "21015"
+    },
+    "contact": {
+        "phone": "+1-934-660-4104",
+        "servicePhone": "800459649"
+    },
+    "birthday": "1998-11-01",
+    "ip": "152.3.46.59",
+    "foo": "bar",
+    "profile": {
+        "about": "As staff end then box. Government low in daughter.",
+        "bio": "Worker face person word remain. City recognize upon protect direction finally laugh sit."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Grant",
+    "age": 23,
+    "address": {
+        "street": "Bowen Loop",
+        "city": "Bakermouth",
+        "state": "Delaware",
+        "zip": "97662"
+    },
+    "contact": {
+        "phone": "893-408-0041x781",
+        "servicePhone": "800770164"
+    },
+    "birthday": "2002-01-01",
+    "ip": "19.130.212.74",
+    "foo": "bar",
+    "profile": {
+        "about": "On number series. Contain draw ability coach build style election.\nAlso spend television bit less check. Develop fine deep animal message. Together kind southern society.",
+        "bio": "Town method bit both meeting garden south. Growth consumer suggest far. Heavy beyond rather be. Power possible determine catch school."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}

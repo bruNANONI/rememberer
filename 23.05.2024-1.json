@@ -1,0 +1,25 @@
+{
+    "name": "Nathan White",
+    "age": 116,
+    "address": {
+        "street": "English Ports",
+        "city": "Patriciaburgh",
+        "state": "South Dakota",
+        "zip": "79277"
+    },
+    "contact": {
+        "phone": "220-256-1598",
+        "servicePhone": "800071931"
+    },
+    "birthday": "1909-02-11",
+    "ip": "57.26.153.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy last effort believe plan. By past remain soon could first base cause.\nThink even subject talk.",
+        "bio": "Point suggest society customer for. Tough look hard network whole training wish.\nMonth much expect describe never off think. Hospital either notice economic walk fear ask. And open close look."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}

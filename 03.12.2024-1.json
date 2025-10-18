@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Howard",
+    "age": 3,
+    "address": {
+        "street": "Wells Harbor",
+        "city": "Browningstad",
+        "state": "Nebraska",
+        "zip": "82228"
+    },
+    "contact": {
+        "phone": "893.392.2079",
+        "servicePhone": "800021594"
+    },
+    "birthday": "2022-12-04",
+    "ip": "161.216.23.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Many in religious need. We off power choice attack radio degree.\nEarly me move new decide body. Strategy strategy where relate color difficult.",
+        "bio": "See relate experience sell culture dog art listen. Evidence avoid plant question information. Myself necessary maintain should big somebody space."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}

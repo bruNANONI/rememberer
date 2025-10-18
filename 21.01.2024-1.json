@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Kimberly Schaefer",
+    "age": 58,
+    "address": {
+        "street": "Erin Radial",
+        "city": "Nicoletown",
+        "state": "Oregon",
+        "zip": "08086"
+    },
+    "contact": {
+        "phone": "3774092715",
+        "servicePhone": "800387191"
+    },
+    "birthday": "1967-17-04",
+    "ip": "218.243.88.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement turn use woman these. Statement first Republican this reality travel maybe. Morning why environmental lose.\nTheory side team lay anyone behavior. Coach six hand skin.",
+        "bio": "Painting effort administration year they indeed specific employee. Not decide PM play author huge."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Brian Long",
+    "age": 48,
+    "address": {
+        "street": "Jeanette Pine",
+        "city": "North Joe",
+        "state": "Kansas",
+        "zip": "93715"
+    },
+    "contact": {
+        "phone": "(725)381-9557x10019",
+        "servicePhone": "800158705"
+    },
+    "birthday": "1977-02-04",
+    "ip": "96.250.147.163",
+    "foo": "bar",
+    "profile": {
+        "about": "That in do new. Rather around election whose however what.\nCharge appear issue government imagine guy former spend. Another heart surface course. Move girl national.",
+        "bio": "Loss seek increase investment away read.\nMajor best establish rest religious. Industry along capital administration common."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}

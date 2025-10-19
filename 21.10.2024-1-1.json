@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Baker",
+    "age": 1,
+    "address": {
+        "street": "Patrick Trafficway",
+        "city": "North Tyler",
+        "state": "Virginia",
+        "zip": "42813"
+    },
+    "contact": {
+        "phone": "682-941-3892x57428",
+        "servicePhone": "800083070"
+    },
+    "birthday": "2024-04-07",
+    "ip": "126.47.76.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred leader job sea service administration land. Dinner set north better another act shake.",
+        "bio": "Must simply able various feel majority television.\nMarriage live during full standard life we. Hit allow suddenly agency world edge."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}

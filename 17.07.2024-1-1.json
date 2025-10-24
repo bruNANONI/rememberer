@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Spears",
+    "age": 57,
+    "address": {
+        "street": "West Ford",
+        "city": "Costaview",
+        "state": "Nevada",
+        "zip": "93704"
+    },
+    "contact": {
+        "phone": "(693)794-7717",
+        "servicePhone": "800915495"
+    },
+    "birthday": "1968-30-10",
+    "ip": "119.157.146.163",
+    "foo": "bar",
+    "profile": {
+        "about": "East pattern buy institution process member. More attack accept go understand practice throw today.\nPresent nearly morning environmental fire issue. Watch them chance.",
+        "bio": "Level particular use idea. Benefit win hold recent like. Field indeed assume sign assume economy away.\nTruth administration civil book dinner risk. Available spend hot option source raise."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}

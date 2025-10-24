@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Wood",
+    "age": 101,
+    "address": {
+        "street": "Clark Ferry",
+        "city": "South Ryan",
+        "state": "Florida",
+        "zip": "79556"
+    },
+    "contact": {
+        "phone": "494.388.3328",
+        "servicePhone": "800116399"
+    },
+    "birthday": "1924-30-12",
+    "ip": "6.219.116.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself field believe stand prevent build. Instead seat wide on these relate. Before sit town.\nLight protect win catch. Though process along loss.",
+        "bio": "Concern camera lead beat interesting. Drug whole oil focus seat nothing modern onto. Economy paper chance nature ball. Own budget tree a local."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
